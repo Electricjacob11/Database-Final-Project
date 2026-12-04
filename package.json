@@ -1,7 +1,7 @@
 {
   "name": "database-final-project",
   "version": "1.0.0",
-  "description": "",
+  "description": "* **Application name:** Restaurant finder\r * **Language and driver:** Node.js with mongodb driver and dotenv\r * **Deployment:** MongoDB atlas\r * **Database:** sample_restaurants\r * **Collections:** restaurants and neighborhoods.\r * **Dataset source:** MongoDB Atlas Sample Dataset (sample_restaurants)",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
@@ -12,6 +12,14 @@
   "type": "commonjs",
   "dependencies": {
     "dotenv": "^18.0.10",
-    "mongodb": "^7.9.1"
-  }
+    "mongodb": "^7.10.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Electricjacob11/Database-Final-Project.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Electricjacob11/Database-Final-Project/issues"
+  },
+  "homepage": "https://github.com/Electricjacob11/Database-Final-Project#readme"
 }
