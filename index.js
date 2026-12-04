@@ -458,7 +458,7 @@ async function main() {
                         running = false;
                         break;
                     default:
-                        console.log("Invalid choice. Enter 1-7.");
+                        console.log("Invalid choice. Enter 1-9.");
                 }
             } catch (err) {
                 console.error(`Operation error: ${err.message}`);
